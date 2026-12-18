@@ -1,4 +1,4 @@
-{% set version = "0.8.10" %}
+{% set version = "0.8.11" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/tidyseurat_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tidyseurat/tidyseurat_{{ version }}.tar.gz
-  sha256: f9d952d20e34cbd3f6908c772aeedf91271259919d2244959a63624ff723825c
+  sha256: cda7243c2a7139a3457925a55869c1bd8f27725575c043f66d691ebaeb9ec922
 
 build:
   number: 0
