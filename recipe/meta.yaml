@@ -3,7 +3,7 @@
 
 package:
   name: r-tidyseurat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cda7243c2a7139a3457925a55869c1bd8f27725575c043f66d691ebaeb9ec922
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
